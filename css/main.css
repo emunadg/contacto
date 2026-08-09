@@ -1,0 +1,39 @@
+/* Manual de Marca Emuná - main.css */
+:root{
+  --naranja:#FF8A1F;
+  --marron:#3C2415;
+  --crema:#FFF6E8;
+  --crema-dark:#F5E9D3;
+  --ocre:#C97A2E;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Asap',sans-serif;
+  background:var(--crema);
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  padding:24px;
+}
+.card{width:100%; max-width:420px; text-align:center;}
+.logo-circle{
+  width:110px; height:110px; background:transparent;
+  border-radius:50%; display:grid; place-items:center;
+  margin:0 auto; border:none;
+}
+.logo-circle img{width:100%; height:100%; object-fit:contain; border-radius:50%; display:none;}
+.logo-text{color:white; font-weight:900; font-size:20px; transform:rotate(-2deg); letter-spacing:-.02em;}
+h1{color:var(--marron); font-size:22px; margin-top:16px; font-weight:900;}
+.sub{font-size:13px; color:var(--marron); opacity:.7; margin-top:6px; line-height:1.4;}
+.btn{
+  display:flex; justify-content:space-between; align-items:center;
+  background:white; border:1px solid rgba(60,36,21,.12);
+  padding:16px 20px; border-radius:999px; margin:10px 0;
+  text-decoration:none; color:var(--marron); font-weight:600;
+  transition:.2s;
+}
+.btn:hover{transform:translateY(-2px); box-shadow:0 8px 20px rgba(60,36,21,.12);}
+.btn.naranja{background:var(--naranja); color:white; border-color:var(--naranja);}
+.btn.marron{background:var(--marron); color:var(--crema); border-color:var(--marron);}
+.dots{opacity:.4}
+.footer{font-size:11px; opacity:.5; margin-top:24px;}
